@@ -6,7 +6,7 @@ class MedianTracker:
         self.max_heap = BinaryHeap('Max')
         self.min_heap = BinaryHeap('Min')
 
-    def add_num(self, x):
+    def add(self, x):
         if self.max_heap.size() == 0 or x <= self.max_heap.peek():
             self.max_heap.push(x)
         else:
