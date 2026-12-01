@@ -49,6 +49,7 @@ class BinaryHeap:
             if self.compare(self.heap[best],self.heap[i]):
                 self.heap[i],self.heap[best]=self.heap[best],self.heap[i]
                 i=best
+            else: break
             i = best
     def push(self,value):
         self.heap.append(value)
